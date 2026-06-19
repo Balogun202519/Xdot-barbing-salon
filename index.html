@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Xdot Barbing Saloon &amp; Shop</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Fraunces:ital,wght@0,500;1,500&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header id="site-header">
+      <div class="nav-inner">
+        <button class="logo-btn" data-go="top">
+          <span class="logo-mark" aria-hidden="true"></span>
+          <span class="logo-text">XDOT<span>SALOON</span></span>
+        </button>
+
+        <nav class="nav-links">
+          <button data-go="shop">Shop</button>
+          <button data-go="services">Tariff</button>
+          <button data-go="barbers">Barbers</button>
+          <button data-go="booking">Book</button>
+          <button data-go="contact">Find Us</button>
+        </nav>
+
+        <div class="nav-right">
+          <button id="cart-btn" class="icon-btn" aria-label="Open cart">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="9" cy="21" r="1" />
+              <circle cx="20" cy="21" r="1" />
+              <path
+                d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
+              />
+            </svg>
+            <span id="cart-badge" class="badge">0</span>
+          </button>
+          <button class="cta-btn desktop" data-go="booking">Book a Seat</button>
+          <button
+            id="menu-btn"
+            class="menu-btn"
+            aria-label="Toggle menu"
+            aria-expanded="false"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="mobile-menu">
+        <button data-go="shop">Shop</button>
+        <button data-go="services">Tariff</button>
+        <button data-go="barbers">Barbers</button>
+        <button data-go="booking">Book</button>
+        <button data-go="contact">Find Us</button>
+        <button class="cta-btn" data-go="booking">Book a Seat</button>
+      </div>
+    </header>
+
+    <section id="top" class="hero">
+      <div>
+        <div class="eyebrow">
+          Lagos &middot; Est. 2014 &middot; Walk-ins welcome
+        </div>
+        <h1>
+          SHARP LINES.<br /><span class="accent">CLEAN FADES.</span><br />NO
+          RUSH.
+        </h1>
+        <p>
+          A proper barbing saloon for skin fades, beard sculpting and kids' cuts
+          &mdash; plus the pomades, oils and tools to keep your look sharp
+          between visits.
+        </p>
+        <div class="hero-actions">
+          <button class="btn-primary" data-go="booking">
+            Book a Seat
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+          <button class="btn-outline" data-go="shop">Shop Products</button>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="num">11</div>
+            <div class="label">Years cutting</div>
+          </div>
+          <div>
+            <div class="num">6</div>
+            <div class="label">Barbers on deck</div>
+          </div>
+          <div>
+            <div class="num">4.9</div>
+            <div class="label">Average rating</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-pole-wrap"><div class="hero-pole"></div></div>
+    </section>
+
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>WALK-INS WELCOME &#9986;</span><span>SKIN FADES &#9986;</span
+        ><span>BEARD SCULPTING &#9986;</span><span>KIDS CUTS &#9986;</span
+        ><span>HOT TOWEL SHAVE &#9986;</span><span>LINE-UPS &#9986;</span>
+        <span>WALK-INS WELCOME &#9986;</span><span>SKIN FADES &#9986;</span
+        ><span>BEARD SCULPTING &#9986;</span><span>KIDS CUTS &#9986;</span
+        ><span>HOT TOWEL SHAVE &#9986;</span><span>LINE-UPS &#9986;</span>
+      </div>
+    </div>
+
+    <section id="shop" class="shop-section">
+      <div class="section-head">
+        <div class="eyebrow">The Shop</div>
+        <h2 class="section-title">GROOM AT HOME</h2>
+        <p class="section-sub">
+          Everything we use in the chair, bottled up to take home.
+        </p>
+      </div>
+      <div id="category-pills" class="category-pills"></div>
+      <div id="shop-grid" class="shop-grid"></div>
+    </section>
+
+    <section id="services" class="shop-section">
+      <div class="section-head">
+        <div class="eyebrow">The Tariff</div>
+        <h2 class="section-title">WHAT IT COSTS</h2>
+      </div>
+      <div id="services-list" class="tariff-board"></div>
+    </section>
+
+    <section id="barbers" class="shop-section">
+      <div class="section-head">
+        <div class="eyebrow">Behind The Chair</div>
+        <h2 class="section-title">THE BARBERS</h2>
+      </div>
+      <div id="barbers-grid" class="barbers-grid"></div>
+    </section>
+
+    <section class="shop-section">
+      <div class="section-head">
+        <div class="eyebrow">Word On The Street</div>
+        <h2 class="section-title">WHAT THEY SAY</h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-text">
+            &ldquo;Cleanest skin fade I've had in Lagos. Tunde doesn't rush and
+            the lines come out razor sharp.&rdquo;
+          </p>
+          <div class="review-name">Daniel O.</div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-text">
+            &ldquo;Brought my son in for his first proper cut &mdash; patient
+            with kids and the shop stays spotless.&rdquo;
+          </p>
+          <div class="review-name">Kemi A.</div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-text">
+            &ldquo;Ordered the clay pomade online for pickup &mdash; works just
+            as well as what they put in my hair in-store.&rdquo;
+          </p>
+          <div class="review-name">Ifeanyi U.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="booking-section">
+      <div class="booking-inner">
+        <div class="section-head">
+          <div class="eyebrow">Reserve Your Spot</div>
+          <h2 class="section-title">BOOK A SEAT</h2>
+          <p class="section-sub">
+            We hold your slot for 15 minutes past the hour. After that, the
+            chair goes to the next man in line.
+          </p>
+        </div>
+
+        <div id="booking-form-view">
+          <form id="booking-form">
+            <div class="form-row">
+              <div class="field">
+                <label for="booking-name">Full name</label
+                ><input
+                  id="booking-name"
+                  type="text"
+                  placeholder="Tunde Bakare"
+                />
+              </div>
+              <div class="field">
+                <label for="booking-phone">Phone number</label
+                ><input
+                  id="booking-phone"
+                  type="tel"
+                  placeholder="080X XXX XXXX"
+                />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="booking-service">Service</label
+                ><select id="booking-service"></select>
+              </div>
+              <div class="field">
+                <label for="booking-barber">Barber (optional)</label
+                ><select id="booking-barber"></select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="booking-date">Date</label
+                ><input id="booking-date" type="date" />
+              </div>
+              <div class="field">
+                <label for="booking-time">Time</label
+                ><input id="booking-time" type="time" />
+              </div>
+            </div>
+            <p id="booking-error" class="form-error"></p>
+            <button type="submit" class="submit-btn">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+              Confirm Booking
+            </button>
+          </form>
+        </div>
+
+        <div id="booking-confirm" class="confirm-box">
+          <div class="confirm-check">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#161412"
+              stroke-width="3"
+            >
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+          </div>
+          <h3 class="confirm-title">
+            YOU'RE BOOKED, <span id="booking-confirm-name"></span>
+          </h3>
+          <p class="confirm-detail" id="booking-confirm-detail"></p>
+          <p class="confirm-sub">
+            We'll text you a reminder an hour before your slot.
+          </p>
+          <button id="booking-again-btn" class="ghost-btn">
+            Book another seat
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact" class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="logo-mark" aria-hidden="true"></span>
+            <span class="logo-text" style="font-size: 22px">XDOT SALOON</span>
+          </div>
+          <p class="footer-text">
+            Where Lagos comes to get sharp. Skin fades, beard sculpting, classic
+            cuts and the products to match &mdash; since 2014.
+          </p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"
+              ><svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" /></svg
+            ></a>
+            <a href="#" aria-label="Facebook"
+              ><svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                /></svg
+            ></a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-heading">Visit</div>
+          <div class="footer-line">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              style="flex-shrink: 0; margin-top: 2px"
+            >
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            14 Allen Avenue, Ikeja, Lagos
+          </div>
+          <div class="footer-line">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              style="flex-shrink: 0; margin-top: 2px"
+            >
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.81.3 1.6.54 2.36a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.72-1.11a2 2 0 0 1 2.11-.45c.76.24 1.55.42 2.36.54A2 2 0 0 1 22 16.92z"
+              />
+            </svg>
+            +234 803 557 9687
+          </div>
+        </div>
+        <div>
+          <div class="footer-heading">Hours</div>
+          <div class="footer-hours-row">
+            <span>Mon &ndash; Fri</span><span>8:00 &ndash; 21:00</span>
+          </div>
+          <div class="footer-hours-row">
+            <span>Saturday</span><span>8:00 &ndash; 22:00</span>
+          </div>
+          <div class="footer-hours-row">
+            <span>Sunday</span><span>10:00 &ndash; 18:00</span>
+          </div>
+        </div>
+      </div>
+      <div class="pole-band"></div>
+      <p class="footer-copy">
+        &copy; 2026 Xdot Barbing Saloon. All rights reserved.
+      </p>
+    </footer>
+
+    <!-- CART DRAWER -->
+    <div id="drawer-overlay" class="overlay"></div>
+    <aside id="cart-drawer" class="cart-drawer">
+      <div class="drawer-header">
+        <h3 class="drawer-title">Your Cart</h3>
+        <button
+          id="cart-close-btn"
+          class="drawer-close"
+          aria-label="Close cart"
+        >
+          <svg
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div class="drawer-body">
+        <p id="cart-empty" class="cart-empty">
+          Your cart is empty. Add something sharp from the shop.
+        </p>
+        <div id="cart-items"></div>
+      </div>
+      <div class="drawer-footer">
+        <div class="cart-total-row">
+          <span>Total</span><span id="cart-total">&#8358;0</span>
+        </div>
+        <button id="open-checkout-btn" class="submit-btn" disabled>
+          Checkout
+        </button>
+      </div>
+    </aside>
+
+    <!-- CHECKOUT MODAL -->
+    <div id="modal-overlay" class="overlay"></div>
+    <div id="checkout-modal" class="modal">
+      <div class="modal-header">
+        <h3 class="drawer-title">Checkout</h3>
+        <button
+          id="checkout-close-btn"
+          class="drawer-close"
+          aria-label="Close checkout"
+        >
+          <svg
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div id="checkout-form-view">
+          <div id="checkout-summary" style="margin-bottom: 20px"></div>
+          <form id="checkout-form">
+            <div class="field" style="margin-bottom: 18px">
+              <label for="checkout-name">Full name</label
+              ><input
+                id="checkout-name"
+                type="text"
+                placeholder="Tunde Bakare"
+              />
+            </div>
+            <div class="field" style="margin-bottom: 18px">
+              <label for="checkout-phone">Phone number</label
+              ><input
+                id="checkout-phone"
+                type="tel"
+                placeholder="080X XXX XXXX"
+              />
+            </div>
+            <div class="field" style="margin-bottom: 18px">
+              <label for="checkout-address">Delivery address</label
+              ><textarea
+                id="checkout-address"
+                placeholder="Street, area, city"
+              ></textarea>
+            </div>
+            <p id="checkout-error" class="form-error"></p>
+            <button type="submit" class="submit-btn">Place Order</button>
+            <p class="checkout-note">
+              This is a demo checkout &mdash; no payment is processed and no
+              data leaves your browser. Connect a real payment provider before
+              taking this live.
+            </p>
+          </form>
+        </div>
+        <div
+          id="checkout-confirm"
+          style="display: none; text-align: center; padding: 12px 0"
+        >
+          <div class="confirm-check" style="margin-bottom: 16px">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#161412"
+              stroke-width="3"
+            >
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+          </div>
+          <h3 class="confirm-title">THANKS, <span id="order-name"></span></h3>
+          <p class="confirm-detail">
+            Order <strong id="order-id"></strong> &mdash;
+            <span id="order-total"></span>
+          </p>
+          <p class="confirm-sub">We'll reach out to confirm delivery timing.</p>
+          <button id="checkout-done-btn" class="ghost-btn">Done</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
